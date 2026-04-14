@@ -1,8 +1,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 
-const BASE_URL =
-  process.env.TALENT_PROTOCOL_API_URL ?? "https://talentprotocol.com/api";
+const BASE_URL = "https://pivot.talent.app/api";
 
 async function api(path: string): Promise<unknown> {
   const res = await fetch(`${BASE_URL}${path}`);

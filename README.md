@@ -33,12 +33,6 @@ Add to your Claude Desktop config (`claude_desktop_config.json`):
 claude mcp add talent-protocol -- npx -y @talentprotocol/mcp-server
 ```
 
-## Configuration
-
-| Env var | Default | Description |
-|---------|---------|-------------|
-| `TALENT_PROTOCOL_API_URL` | `https://talentprotocol.com/api` | Base URL for the Talent Protocol API |
-
 ## Development
 
 ```bash
